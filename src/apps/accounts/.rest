@@ -1,0 +1,20 @@
+# POST http://127.0.0.1:8000/api/v1/auth/register/
+# Content-Type: application/json
+
+# {
+#   "email": "user7@example.com",
+#   "username": "tstuser",
+#   "password": "mypassword123",
+#   "password2": "mypassword123"
+# }
+
+POST http://127.0.0.1:8000/api/v1/auth/login/
+Content-Type: application/json
+
+{
+  "email": "user7@example.com",
+  "password": "mypassword123"
+}
+
+# POST http://127.0.0.1:8000/api/v1/auth/logout/
+# Authorization: Token 4a38d99163c0e2e9dadbfd1c3399a9eedbdf5370

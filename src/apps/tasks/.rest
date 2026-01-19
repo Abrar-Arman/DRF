@@ -1,0 +1,21 @@
+# POST http://127.0.0.1:8000/api/v1/tasks/
+# Content-Type: application/json
+# Authorization: Token 523956d1b43816366881442a6e9a3961f6daf2fd
+
+# {
+#   "title": "Test2 task ",
+#   "description": "Created "
+# }
+
+# GET http://127.0.0.1:8000/api/v1/tasks/
+# Authorization: Token 523956d1b43816366881442a6e9a3961f6daf2fd
+
+# PATCH http://127.0.0.1:8000/api/v1/tasks/1/
+# Content-Type: application/json
+# Authorization: Token 523956d1b43816366881442a6e9a3961f6daf2fd
+
+# {
+#   "title": "Test2 task "
+# }
+
+
